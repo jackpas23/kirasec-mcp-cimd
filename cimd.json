@@ -1,0 +1,34 @@
+{
+ "client_id": "https://jackpas23.github.io/kirasec-mcp-cimd/cimd.json",
+ "client_name": "kirasec MCP research client",
+ "client_uri": "https://jackpas23.github.io/kirasec-mcp-cimd/",
+ "redirect_uris": [
+  "https://jackpas23.github.io/kirasec-mcp-cimd/cb",
+  "http://127.0.0.1:8765/cb",
+  "http://localhost:8765/cb"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "scope": "openid profile email offline_access api:read tools:execute transactions:read accountdetailed:read investments:read",
+ "software_id": "kirasec-mcp-cimd",
+ "software_version": "1.0.0",
+ "jwks": {
+  "keys": [
+   {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "AEYSAvVzx_GQf18Y9ZJ_M_8QwVeoSsslw-K73fyCF2Q",
+    "y": "tvHk05JujOnrOFJbtRepcgJLmxDqR7eMvCCVRvi972A",
+    "kid": "kirasec-1",
+    "alg": "ES256",
+    "use": "sig"
+   }
+  ]
+ }
+}
